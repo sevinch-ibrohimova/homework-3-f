@@ -17,6 +17,7 @@ func MonthlyPayment(p Product) Price {
 	if p.Months < 3 || p.Months > 24 {
 		return 0
 	}
+
 	return p.Price / Price(p.Months)
 }
 
